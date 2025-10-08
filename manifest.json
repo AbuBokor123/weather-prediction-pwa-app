@@ -1,0 +1,21 @@
+
+{
+"name":"Weather prediction App" ,
+"short_name": "weatherApp",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#2196f3",
+"icons": [
+{
+"src": "weather.png",
+"sizes": "192x192",
+"type": "image/png"
+},
+{
+"src": "weather1.png",
+"sizes": "512x512",
+"type": "image/png"
+}
+]
+}
